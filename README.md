@@ -1,10 +1,10 @@
 # hakemkakar-commits.github.io
-Miyah Abdul Hakim Akhondzada Kakarمیاه عبدالحکیم آخند زاده کاکړ
+Miyah Abdul Hakim Akhondzada Kakarمیاه عبدالحکیم آخندزاده کاکړ
 <html lang="fa">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>میاه عبدالحکیم آخند زاده کاکړ | زندگی‌نامه و سوابق کاری</title>
+<title>میاه عبدالحکیم آخندزاده کاکړ | زندگی‌نامه و سوابق کاری</title>
 <meta name="description" content="زندگی‌نامه و سوابق تحصیلی و کاری میاه عبدالحکیم آخند زاده کاکړ، شامل سابقه تدریس در مکاتب غازی امان‌الله خان، شایسته هیواد و عمر خیام و مسئولیت فعلی در حوزه نهم کابل.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://hakemkakar3-commits.github.io/hakemkakar-commits.github.io/">
