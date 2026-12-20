@@ -1,164 +1,160 @@
 <!DOCTYPE html>
 <html lang="fa" dir="rtl">
-    https://hakemkakar3-commits.github.io/hakemkakar3-commits.github.io-/?utm_source=chatgpt.com
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <!-- کد تأیید گوگل سرچ کنسول خود را دقیقاً در خط پایین قرار دهید -->
-    <!-- <meta name="google-site-verification" content="کد_تایید_شما" /> -->
-    
-    <title>زندگی‌نامه و سوابق کاری میاه عبدالحکیم آخندزاده کاکړ | Miyah Abdul Hakim Akhondzada Kakar</title>
-    <meta name="description" content="زندگی‌نامه جامع، تحصیلات و سوابق کاری میاه عبدالحکیم آخندزاده کاکړ (میا عبدالحکیم آخندزاده)، آمر پرسونل حوزه نهم شهر کابل و باشنده اصلی قریه زمین‌اوغور ولسوالی میربچه‌کوت.">
-    <meta name="keywords" content="میاه عبدالحکیم آخندزاده کاکړ, میا عبدالحکیم آخندزاده, عبدالحکیم کاکر, قریه زمین اوغور, ولسوالی میربچه کوت, حوزه نهم کابل, Miyah Abdul Hakim Akhondzada Kakar, Miah Abdul Hakim Akhundzada">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>زندگی‌نامه میاه عبدالحکیم آخندزاده کاکړ | Miyah Abdul Hakim Akhundzada Kakar</title>
+  <meta name="description" content="زندگی‌نامه رسمی میاه عبدالحکیم آخندزاده کاکړ، فرزند عبدالحلیم، نوه عبدالستار، نبیره عبدالقدیر، فارغ‌التحصیل حقوق و علوم سیاسی دانشگاه تابش و آمر پیژند حوزه نهم امنیتی.">
+  <meta name="keywords" content="میاه عبدالحکیم آخندزاده کاکړ, میا عبدالحکیم آخندزاده کاکړ, Miyah Abdul Hakim Akhundzada Kakar, میربچه‌کوت, زمین اوغور, دانشگاه تابش, حوزه نهم امنیتی">
+  
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Miyah Abdul Hakim Akhundzada Kakar",
+    "alternateName": ["میاه عبدالحکیم آخندزاده کاکړ", "میا عبدالحکیم آخندزاده کاکړ"],
+    "birthDate": "1984",
+    "birthPlace": {
+      "@type": "Place",
+      "name": "Zamin Oghor, Mir Bacha Kot, Kabul, Afghanistan"
+    },
+    "alumniOf": {
+      "@type": "CollegeOrUniversity",
+      "name": "Tabesh University"
+    },
+    "jobTitle": "Head of Personnel, 9th Security District",
+    "knowsLanguage": ["Dari", "Pashto", "English"]
+  }
+  </script>
 
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "Person",
-      "name": "میاه عبدالحکیم آخندزاده کاکړ",
-      "alternateName": [
-        "میا عبدالحکیم آخندزاده کاکر",
-        "میاه عبدالحکیم آخند زاده",
-        "Miyah Abdul Hakim Akhondzada Kakar",
-        "Miah Abdul Hakim Akhundzada Kakar"
-      ],
-      "birthDate": "1984-12-31",
-      "birthPlace": {
-        "@type": "Place",
-        "name": "قریه زمین‌اوغور، ولسوالی میربچه‌کوت، ولایت کابل، افغانستان"
-      },
-      "alumniOf": {
-        "@type": "CollegeOrUniversity",
-        "name": "دانشگاه باختر"
-      },
-      "hasCredential": {
-        "@type": "EducationalOccupationalCredential",
-        "credentialCategory": "لیسانس حقوق و علوم سیاسی"
-      },
-      "knowsLanguage": ["دری", "پشتو", "انگلیسی"],
-      "jobTitle": "آمر پرسونل و مدیر اداری",
-      "worksFor": {
-        "@type": "Organization",
-        "name": "حوزه نهم امنیتی شهر کابل"
-      }
+  <style>
+    body {
+      font-family: Tahoma, Arial, sans-serif;
+      line-height: 1.8;
+      max-width: 850px;
+      margin: 30px auto;
+      padding: 20px;
+      background-color: #f9f9f9;
+      color: #222;
     }
-    </script>
-
-    <style>
-        body {
-            font-family: Tahoma, Arial, sans-serif;
-            background-color: #f3f6f8;
-            color: #263238;
-            margin: 0;
-            padding: 18px;
-            line-height: 1.9;
-        }
-        main {
-            max-width: 850px;
-            margin: 20px auto;
-            background-color: #ffffff;
-            padding: 30px;
-            border-radius: 12px;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
-        }
-        .header-box {
-            text-align: center;
-            border-bottom: 2px solid #eceff1;
-            padding-bottom: 20px;
-            margin-bottom: 25px;
-        }
-        .profile-img {
-            width: 140px;
-            height: 140px;
-            border-radius: 50%;
-            object-fit: cover;
-            border: 3px solid #17365d;
-            margin-bottom: 12px;
-        }
-        h1 {
-            color: #17365d;
-            font-size: 24px;
-            margin: 8px 0;
-        }
-        .subtitle {
-            color: #546e7a;
-            font-size: 16px;
-            margin: 0;
-        }
-        h2 {
-            color: #245b8f;
-            font-size: 19px;
-            border-bottom: 1px solid #dce5ec;
-            padding-bottom: 6px;
-            margin-top: 28px;
-        }
-        ul {
-            padding-right: 20px;
-        }
-        li {
-            margin-bottom: 8px;
-        }
-        .en-section {
-            direction: ltr;
-            text-align: left;
-            background-color: #f8fafc;
-            padding: 20px;
-            border-radius: 8px;
-            margin-top: 30px;
-            border-left: 4px solid #17365d;
-        }
-    </style>
+    .card {
+      background: #fff;
+      padding: 30px;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+      margin-bottom: 25px;
+    }
+    h1, h2 {
+      color: #1a365d;
+      border-bottom: 2px solid #e2e8f0;
+      padding-bottom: 8px;
+    }
+    ul {
+      padding-right: 20px;
+    }
+    .en {
+      direction: ltr;
+      text-align: left;
+      font-family: Arial, sans-serif;
+    }
+    .en ul {
+      padding-left: 20px;
+      padding-right: 0;
+    }
+  </style>
 </head>
 <body>
-    <main>
-        <div class="header-box">
-           <img src="profile.png.JPG" alt="میاه عبدالحکیم آخندزاده کاکړ" class="profile-img">
-            <h1>زندگی‌نامه میاه عبدالحکیم آخندزاده کاکړ</h1>
-            <p class="subtitle">Miyah Abdul Hakim Akhondzada Kakar | کارمند اسبق دولتی، استاد و مدیر اداری</p>
-        </div>
 
-        <section>
-            <h2>معرفی و زادگاه</h2>
-            <p>
-                <strong>میاه عبدالحکیم آخندزاده کاکړ</strong> (که به صورت <em>میا عبدالحکیم آخندزاده</em> نیز نوشته می‌شود)، فرزند <strong>عبدالحلیم</strong> و نواسه <strong>عبدالعلی</strong>، در سال ۱۳۶۳ خورشیدی (مطابق با ۱۹۸۴ میلادی) در یک خانواده متدین و علم‌دوست در <strong>قریه زمین‌اوغور (زمین‌آغور) ولسوالی میربچه‌کوت ولایت کابل</strong> دیده به جهان گشود.
-            </p>
-        </section>
+  <div class="card">
+    <h1>زندگی‌نامه میاه عبدالحکیم آخندزاده کاکړ</h1>
+    <p><strong>میاه عبدالحکیم آخندزاده کاکړ</strong> (متولد ۱۳۶۳ خورشیدی / ۱۹۸۴ میلادی در قریه زمین‌اوغور، ولسوالی میربچه‌کوت ولایت کابل) فرزند عبدالحلیم، نوه عبدالستار و نبیره عبدالقدیر است. وی ساکن ساحه بوستان کابل (ناحیه ۱۷) می‌باشد و دارای مدرک لیسانس در رشته <strong>حقوق و علوم سیاسی</strong> از <strong>دانشگاه تابش</strong> (کابل) است.</p>
+    
+    <h2>سوابق کاری</h2>
+    <ul>
+      <li><strong>۱۴۰۰ خورشیدی – اکنون:</strong> آمر پیژند حوزه نهم امنیتی</li>
+      <li><strong>۱۳۹۹ – ۱۴۰۰ خورشیدی:</strong> معلم در لیسه عالی عمر خیام</li>
+      <li><strong>۱۳۹۸ – ۱۳۹۹ خورشیدی:</strong> معلم در لیسه عالی شایسته هیواد</li>
+      <li><strong>۱۳۸۷ – ۱۳۹۷ خورشیدی:</strong> معلم در لیسه عالی غازی امان‌الله خان</li>
+    </ul>
 
-        <section>
-            <h2>تحصیلات و زبان‌ها</h2>
-            <ul>
-                <li><strong>تحصیلات عالی:</strong> فارغ‌التحصیل در رشته <strong>حقوق و علوم سیاسی</strong> در مقطع لیسانس از دانشگاه باختر.</li>
-                <li><strong>تسلط به زبان‌ها:</strong> مسلط به زبان‌های ملی <strong>دری</strong> و <strong>پشتو</strong>، و آشنایی کامل با زبان <strong>انگلیسی</strong>.</li>
-                <li><strong>مهارت‌های تخصصی:</strong> مهارت کامل در امور اداری، مدیریت منابع بشری، قوانین نافذه و کار با نرم‌افزارهای اداری (Word و Excel).</li>
-            </ul>
-        </section>
+    <h2>مهارت‌ها و زبان‌ها</h2>
+    <ul>
+      <li>تسلط کامل به زبان‌های دری، پشتو و انگلیسی</li>
+      <li>مهارت پیشرفته در برنامه‌های Microsoft Word و Microsoft Excel</li>
+    </ul>
+  </div>
 
-        <section>
-            <h2>سوابق کاری و تجربیات</h2>
-            <ul>
-                <li><strong>حوزه نهم امنیتی شهر کابل:</strong> ایفای وظیفه به عنوان <strong>آمر پرسونل</strong> و مسئول امور اداری و منابع بشری.</li>
-                <li><strong>عرصه معارف و آموزش:</strong> سابقه فعالیت به عنوان <strong>استاد و آموزگار</strong> در بخش‌های تعلیمی و تربیتی.</li>
-                <li><strong>مدیریت و خدمات ملکی:</strong> تجربه گسترده در تنظیم اسناد رسمی، مدیریت اداری و حل مسائل حقوقی و اجتماعی.</li>
-            </ul>
-        </section>
+  <div class="card">
+    <h1>د میاه عبدالحکیم آخندزاده کاکړ ژوندلیک</h1>
+    <p><strong>میاه عبدالحکیم آخندزاده کاکړ</strong> (زوکړه ۱۳۶۳ هـ ش / ۱۹۸۴ م، د کابل ولایت د میربچه‌کوټ ولسوالۍ د زمین‌اوغور کلي) د عبدالحلیم زوی، د عبدالستار لمسی او د عبدالقدیر کړوسی دی. هغه د کابل په <strong>تابش پوهنتون</strong> کې د <strong>حقوقو او سیاسي علومو</strong> په برخه کې د لیسانس سند ترلاسه کړی دی.</p>
+    
+    <h2>کاري مخینه</h2>
+    <ul>
+      <li><strong>۱۴۰۰ هـ ش – تر اوسه:</strong> د نهمې امنیتي حوزې د پېژند آمر</li>
+      <li><strong>۱۳۹۹ – ۱۴۰۰ هـ ش:</strong> په عمر خیام عالي لیسه کې ښوونکی</li>
+      <li><strong>۱۳۹۸ – ۱۳۹۹ هـ ش:</strong> په شایسته هیواد عالي لیسه کې ښوونکی</li>
+      <li><strong>۱۳۸۷ – ۱۳۹۷ هـ ش:</strong> په غازي امان‌الله خان عالي لیسه کې ښوونکی</li>
+    </ul>
+  </div>
 
-        <section class="en-section">
-            <h2>Biography (English Summary)</h2>
-            <p>
-                <strong>Miyah Abdul Hakim Akhondzada Kakar</strong> (also spelled <em>Miah Abdul Hakim Akhundzada Kakar</em>), son of Abdul Halim and grandson of Abdul Ali, was born in 1984 in <strong>Zamin Oghor village, Mir Bacha Kot district, Kabul Province, Afghanistan</strong>.
-            </p>
-            <p>
-                He holds a Bachelor's degree in <strong>Law and Political Science</strong> from Bakhtar University and is fluent in Dari, Pashto, and English. Throughout his career, he has served as an educator and held key administrative roles, notably as the <strong>Head of Personnel (HR Manager) for Police District 9 (PD9) in Kabul</strong>.
-            </p>
-        </section>
-    </main>
+  <div class="card en">
+    <h1>Biography of Miyah Abdul Hakim Akhundzada Kakar</h1>
+    <p><strong>Miyah Abdul Hakim Akhundzada Kakar</strong> (born 1984 in Zamin Oghor village, Mir Bacha Kot district, Kabul Province) is the son of Abdul Halim, grandson of Abdul Sattar, and great-grandson of Abdul Qadir. He currently resides in Bostan Kabul, District 17, and holds a Bachelor's degree in <strong>Law and Political Science</strong> from <strong>Tabesh University</strong> in Kabul.</p>
+    
+    <h2>Professional Experience</h2>
+    <ul>
+      <li><strong>1400 SH (2021) – Present:</strong> Head of Personnel, 9th Security District</li>
+      <li><strong>1399 – 1400 SH (2020 – 2021):</strong> Teacher at Omar Khayyam High School</li>
+      <li><strong>1398 – 1399 SH (2019 – 2020):</strong> Teacher at Shayesta Hewad High School</li>
+      <li><strong>1387 – 1397 SH (2008 – 2018):</strong> Teacher at Ghazi Amanullah Khan High School</li>
+    </ul>
+
+    <h2>Skills & Languages</h2>
+    <ul>
+      <li>Fluent in Dari, Pashto, and English</li>
+      <li>Proficient in Microsoft Word and Microsoft Excel</li>
+    </ul>
+  </div>
+
 </body>
 </html>
-# زندگی‌نامه میاه عبدالحکیم آخندزاده کاکړ
-**Miyah Abdul Hakim Akhondzada Kakar**
+# میاه عبدالحکیم آخندزاده کاکړ | Miyah Abdul Hakim Akhundzada Kakar
 
-* **زادگاه:** قریه زمین‌اوغور، ولسوالی میربچه‌کوت، ولایت کابل، افغانستان
-* **تحصیلات:** لیسانس حقوق و علوم سیاسی (دانشگاه باختر)
-* **سوابق کاری:** آمر پرسونل حوزه نهم امنیتی شهر کابل و استاد
+## زندگی‌نامه (دری)
+**میاه عبدالحکیم آخندزاده کاکړ** (متولد ۱۳۶۳ خورشیدی / ۱۹۸۴ میلادی در قریه زمین‌اوغور، ولسوالی میربچه‌کوت ولایت کابل) فرزند عبدالحلیم، نوه عبدالستار و نبیره عبدالقدیر است. وی ساکن ساحه بوستان کابل (ناحیه ۱۷) می‌باشد و دارای مدرک لیسانس در رشته **حقوق و علوم سیاسی** از **دانشگاه تابش** (کابل) است.
 
-مشاهده صفحه رسمی زندگی‌نامه: [https://github.io](https://github.io)
+### سوابق کاری:
+* **۱۴۰۰ خورشیدی – اکنون:** آمر پیژند حوزه نهم امنیتی
+* **۱۳۹۹ – ۱۴۰۰ خورشیدی:** معلم در لیسه عالی عمر خیام
+* **۱۳۹۸ – ۱۳۹۹ خورشیدی:** معلم در لیسه عالی شایسته هیواد
+* **۱۳۸۷ – ۱۳۹۷ خورشیدی:** معلم در لیسه عالی غازی امان‌الله خان
+
+### مهارت‌ها و زبان‌ها:
+* تسلط کامل به زبان‌های **دری، پشتو و انگلیسی**
+* مهارت پیشرفته در برنامه‌های **Microsoft Word** و **Microsoft Excel**
+
+---
+
+## ژوندلیک (پښتو)
+**میاه عبدالحکیم آخندزاده کاکړ** (زوکړه ۱۳۶۳ هـ ش / ۱۹۸۴ م، د کابل ولایت د میربچه‌کوټ ولسوالۍ د زمین‌اوغور کلي) د عبدالحلیم زوی، د عبدالستار لمسی او د عبدالقدیر کړوسی دی. هغه د کابل په **تابش پوهنتون** کې د **حقوقو او سیاسي علومو** په برخه کې د لیسانس سند ترلاسه کړی دی.
+
+### کاري مخینه:
+* **۱۴۰۰ هـ ش – تر اوسه:** د نهمې امنیتي حوزې د پېژند آمر
+* **۱۳۹۹ – ۱۴۰۰ هـ ش:** په عمر خیام عالي لیسه کې ښوونکی
+* **۱۳۹۸ – ۱۳۹۹ هـ ش:** په شایسته هیواد عالي لیسه کې ښوونکی
+* **۱۳۸۷ – ۱۳۹۷ هـ ش:** په غازي امان‌الله خان عالي لیسه کې ښوونکی
+
+---
+
+## Biography (English)
+**Miyah Abdul Hakim Akhundzada Kakar** (born 1984 in Zamin Oghor village, Mir Bacha Kot district, Kabul Province) is the son of Abdul Halim, grandson of Abdul Sattar, and great-grandson of Abdul Qadir. He holds a Bachelor's degree in **Law and Political Science** from **Tabesh University** in Kabul.
+
+### Work Experience:
+* **1400 SH (2021) – Present:** Head of Personnel, 9th Security District
+* **1399 – 1400 SH (2020 – 2021):** Teacher at Omar Khayyam High School
+* **1398 – 1399 SH (2019 – 2020):** Teacher at Shayesta Hewad High School
+* **1387 – 1397 SH (2008 – 2018):** Teacher at Ghazi Amanullah Khan High School
+
+### Skills & Languages:
+* Fluent in **Dari, Pashto, and English**
+* Proficient in **Microsoft Word** and **Microsoft Excel**
