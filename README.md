@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="fa" dir="rtl">
-    https://hakemkakar3-commits.github.io/hakemkakar3-commits.github.io-3/?utm_source=chatgpt.com
+    https://hakemkakar3-commits.github.io/hakemkakar3-commits.github.io-/?utm_source=chatgpt.com
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -112,7 +112,7 @@
 <body>
     <main>
         <div class="header-box">
-            <img src="profile.PNG.JPG" alt="میاه عبدالحکیم آخندزاده کاکړ" class="profile-img">
+           <img src="profile.png.JPG" alt="میاه عبدالحکیم آخندزاده کاکړ" class="profile-img">
             <h1>زندگی‌نامه میاه عبدالحکیم آخندزاده کاکړ</h1>
             <p class="subtitle">Miyah Abdul Hakim Akhondzada Kakar | کارمند اسبق دولتی، استاد و مدیر اداری</p>
         </div>
